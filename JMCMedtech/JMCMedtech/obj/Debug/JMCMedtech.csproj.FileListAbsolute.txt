@@ -1,0 +1,11 @@
+C:\Users\user\source\repos\JMCMedtech\JMCMedtech\bin\Debug\JMCMedtech.exe.config
+C:\Users\user\source\repos\JMCMedtech\JMCMedtech\bin\Debug\JMCMedtech.exe
+C:\Users\user\source\repos\JMCMedtech\JMCMedtech\bin\Debug\JMCMedtech.pdb
+C:\Users\user\source\repos\JMCMedtech\JMCMedtech\obj\Debug\JMCMedtech.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\JMCMedtech\JMCMedtech\obj\Debug\JMCMedtech.frmFacultyDashboard.resources
+C:\Users\user\source\repos\JMCMedtech\JMCMedtech\obj\Debug\JMCMedtech.Properties.Resources.resources
+C:\Users\user\source\repos\JMCMedtech\JMCMedtech\obj\Debug\JMCMedtech.csproj.GenerateResource.cache
+C:\Users\user\source\repos\JMCMedtech\JMCMedtech\obj\Debug\JMCMedtech.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\JMCMedtech\JMCMedtech\obj\Debug\JMCMedtech.exe
+C:\Users\user\source\repos\JMCMedtech\JMCMedtech\obj\Debug\JMCMedtech.pdb
+C:\Users\user\source\repos\JMCMedtech\JMCMedtech\obj\Debug\JMCMedtech.exe.config
